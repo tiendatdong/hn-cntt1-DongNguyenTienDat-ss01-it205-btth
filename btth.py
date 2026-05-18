@@ -1,0 +1,16 @@
+print('Nhap thong tin benh nhan: ');
+name_patient = input('Nhap ten benh nhan: ');
+sex_patient = input('Nhap gioi tinh benh nhan: ');
+age_patient = int(input('Nhap tuoi benh nhan: '));
+phone_patient = input('Nhap so dien thoai benh nhan: ');
+email_patient = input('Nhap email benh nhan: ');
+symptom = input('Nhap trieu chung benh nhan: ');
+price_patient = float(input('Nhap chi phi kham benh: '));
+print('--- PHIEU KHAM BENH ---');
+print('Ten benh nhan: ', name_patient, type(name_patient));
+print('Gioi tinh benh nhan: ', str(sex_patient), type(sex_patient));
+print('Tuoi benh nhan: ', str(age_patient), type(age_patient));
+print('So dien thoai benh nhan: ', phone_patient, type(phone_patient));
+print('Email benh nhan: ', email_patient, type(email_patient));
+print('Trieu chung benh nhan: ', symptom, type(symptom));
+print('Chi phi kham benh: ', str(price_patient), type(price_patient));
